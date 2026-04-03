@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BFS & DFS Pathfinding Visualizer</title>
+<link rel="stylesheet" href="style.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&display=swap');
+</style>
+</head>
+<body>
+<h1>BFS & DFS Pathfinding Visualizer</h1>
+
+<div id="instructions">
+  Click <span class="start-text">Start</span>, to place a starting point.<br>
+  Click <span class="end-text">End</span>, to place the end point.<br>
+  Drag the cursor to add <span class="wall-text">Walls</span>.<br>
+  Choose BFS (or) DFS to run the algorithm.
+</div>
+<div id="message-box" class="message-box"></div>
+
+
+<div id="controls">
+  <button id="set-start">Set Start</button>
+  <button id="set-end">Set End</button>
+  <button id="draw-walls">Draw Walls</button>
+  <button id="bfs-btn">Run BFS</button>
+  <button id="dfs-btn">Run DFS</button>
+  <button id="reset-btn">Reset Grid</button>
+</div>
+
+<div id="grid-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
